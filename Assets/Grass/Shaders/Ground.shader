@@ -20,14 +20,14 @@ Shader "Grass/Ground"
     Properties
     {
         [Header(Base Color)]
-        _BaseColor          ("地面色调", Color) = (1, 1, 1, 1)
-        [NoScaleOffset] _BaseMap ("颜色图 (Color, sRGB)", 2D) = "white" {}
-        _TilingMeters       ("平铺：多少米一张图", Float) = 4.0
-        _MacroTiling        ("宏观平铺倍率（打散重复）", Float) = 7.0
-        _MacroStrength      ("宏观明暗变化", Range(0, 1)) = 0.25
+        _BaseColor          ("地面Tint", Color) = (1, 1, 1, 1)
+        [NoScaleOffset] _BaseMap ("BaseColorMap", 2D) = "white" {}
+        _TilingMeters       ("平铺", Float) = 4.0
+        _MacroTiling        ("平铺倍率", Float) = 7.0
+        _MacroStrength      ("明暗变化", Range(0, 1)) = 0.25
 
         [Header(Normal and Roughness)]
-        [NoScaleOffset] _NormalMap ("法线图 (NormalGL)", 2D) = "bump" {}
+        [NoScaleOffset] _NormalMap ("法线 NormalMap", 2D) = "bump" {}
         _NormalScale        ("法线强度", Range(0, 2)) = 1.0
         [NoScaleOffset] _RoughnessMap ("粗糙度图 (R)", 2D) = "white" {}
         _RoughnessMin       ("粗糙度下限", Range(0, 1)) = 0.55
@@ -35,7 +35,7 @@ Shader "Grass/Ground"
         _SpecIntensity      ("高光强度", Range(0, 2)) = 0.55
 
         [Header(Height Detail)]
-        [NoScaleOffset] _HeightMap ("高度图 (Displacement)", 2D) = "gray" {}
+        [NoScaleOffset] _HeightMap ("高度图 Displacement", 2D) = "gray" {}
         _HeightDetail       ("高度→法线细节", Range(0, 4)) = 1.2
         _HeightAO           ("高度→细节 AO", Range(0, 1)) = 0.45
 
@@ -52,13 +52,13 @@ Shader "Grass/Ground"
         _RoadDarken         ("路面压暗", Range(0, 1)) = 0.30
         _RoadSmooth         ("路面光滑度增量", Range(0, 1)) = 0.35
         _RoadNormalBoost    ("路面法线增强", Range(0, 3)) = 1.6
-        _RoadMaskToLayer    ("道路掩码混合到 Terrain Layer 2", Range(0, 1)) = 0
+        [Toggle]_RoadMaskToLayer    ("道路掩码混合到 Terrain Layer 2", Range(0, 1)) = 0
 
         [Header(Terrain Layers)]
-        _TerrainLayerTint0  ("Terrain Layer 0 色调", Color) = (1, 1, 1, 1)
-        _TerrainLayerTint1  ("Terrain Layer 1 色调", Color) = (1, 1, 1, 1)
-        _TerrainLayerTint2  ("Terrain Layer 2 色调", Color) = (1, 1, 1, 1)
-        _TerrainLayerTint3  ("Terrain Layer 3 色调", Color) = (1, 1, 1, 1)
+        _TerrainLayerTint0  ("Terrain Layer 0", Color) = (1, 1, 1, 1)
+        _TerrainLayerTint1  ("Terrain Layer 1", Color) = (1, 1, 1, 1)
+        _TerrainLayerTint2  ("Terrain Layer 2", Color) = (1, 1, 1, 1)
+        _TerrainLayerTint3  ("Terrain Layer 3", Color) = (1, 1, 1, 1)
 
         [HideInInspector] [PerRendererData] _Control ("Control (RGBA)", 2D) = "red" {}
         [HideInInspector] [PerRendererData] _Splat0 ("Layer 0 (R)", 2D) = "white" {}

@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 
 // ============================================================================
-//  GrassFieldData —— 烘焙后的草场数据（Unity 里替代 PCG 产物的东西）
+//  GrassFieldData —— 烘焙后的草场数据(替代PCG生成)
 //
 //  数据存成二进制 TextAsset（.bytes）而不是 struct 数组：
 //    300k 株 → 9.6MB 二进制；同样的东西如果用 struct 数组走 YAML 序列化，

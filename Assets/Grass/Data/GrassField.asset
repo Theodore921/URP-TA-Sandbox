@@ -16,309 +16,329 @@ MonoBehaviour:
   fieldSize: {x: 200, y: 200}
   densityNear: 160
   densityFar: 28
-  radiusNear: 20
-  radiusFar: 120
+  radiusNear: 14
+  radiusFar: 150
   clumpSize: 2.5
   seed: 20261024
   binary: {fileID: 4900000, guid: c69d85c1a96dadb4c8352f9e0f56c424, type: 3}
   chunks:
+  - coord: {x: -4, y: -4}
+    center: {x: -12, y: 25, z: -12}
+    radius: 22.6272
+    start: 0
+    count: 174
   - coord: {x: -4, y: -3}
     center: {x: -12, y: 25, z: 20}
     radius: 22.6272
-    start: 0
-    count: 309
+    start: 174
+    count: 2266
   - coord: {x: -4, y: -2}
     center: {x: -12, y: 25, z: 52}
     radius: 22.6272
-    start: 309
-    count: 1432
+    start: 2440
+    count: 1707
   - coord: {x: -4, y: -1}
     center: {x: -12, y: 25, z: 84}
     radius: 22.6272
-    start: 1741
-    count: 1709
+    start: 4147
+    count: 1684
   - coord: {x: -4, y: 0}
     center: {x: -12, y: 25, z: 116}
     radius: 22.6272
-    start: 3450
-    count: 2679
+    start: 5831
+    count: 2917
   - coord: {x: -4, y: 1}
     center: {x: -12, y: 25, z: 148}
     radius: 22.6272
-    start: 6129
-    count: 2262
+    start: 8748
+    count: 3054
   - coord: {x: -4, y: 2}
     center: {x: -12, y: 25, z: 180}
     radius: 22.6272
-    start: 8391
-    count: 332
+    start: 11802
+    count: 2550
+  - coord: {x: -4, y: 3}
+    center: {x: -12, y: 25, z: 212}
+    radius: 22.6272
+    start: 14352
+    count: 142
   - coord: {x: -3, y: -4}
     center: {x: 20, y: 25, z: -12}
     radius: 22.6272
-    start: 8723
-    count: 282
+    start: 14494
+    count: 2046
   - coord: {x: -3, y: -3}
     center: {x: 20, y: 25, z: 20}
     radius: 22.6272
-    start: 9005
-    count: 14875
+    start: 16540
+    count: 31286
   - coord: {x: -3, y: -2}
     center: {x: 20, y: 25, z: 52}
     radius: 22.6272
-    start: 23880
-    count: 29343
+    start: 47826
+    count: 38797
   - coord: {x: -3, y: -1}
     center: {x: 20, y: 25, z: 84}
     radius: 22.6272
-    start: 53223
-    count: 41766
+    start: 86623
+    count: 50548
   - coord: {x: -3, y: 0}
     center: {x: 20, y: 25, z: 116}
     radius: 22.6272
-    start: 94989
-    count: 29399
+    start: 137171
+    count: 35260
   - coord: {x: -3, y: 1}
     center: {x: 20, y: 25, z: 148}
     radius: 22.6272
-    start: 124388
-    count: 29222
+    start: 172431
+    count: 38893
   - coord: {x: -3, y: 2}
     center: {x: 20, y: 25, z: 180}
     radius: 22.6272
-    start: 153610
-    count: 16633
+    start: 211324
+    count: 35822
   - coord: {x: -3, y: 3}
     center: {x: 20, y: 25, z: 212}
     radius: 22.6272
-    start: 170243
-    count: 325
+    start: 247146
+    count: 2511
   - coord: {x: -2, y: -4}
     center: {x: 52, y: 25, z: -12}
     radius: 22.6272
-    start: 170568
-    count: 1953
+    start: 249657
+    count: 2670
   - coord: {x: -2, y: -3}
     center: {x: 52, y: 25, z: 20}
     radius: 22.6272
-    start: 172521
-    count: 22353
+    start: 252327
+    count: 29369
   - coord: {x: -2, y: -2}
     center: {x: 52, y: 25, z: 52}
     radius: 22.6272
-    start: 194874
-    count: 31190
+    start: 281696
+    count: 34386
   - coord: {x: -2, y: -1}
     center: {x: 52, y: 25, z: 84}
     radius: 22.6272
-    start: 226064
-    count: 45183
+    start: 316082
+    count: 47069
   - coord: {x: -2, y: 0}
     center: {x: 52, y: 25, z: 116}
     radius: 22.6272
-    start: 271247
-    count: 47472
+    start: 363151
+    count: 49299
   - coord: {x: -2, y: 1}
     center: {x: 52, y: 25, z: 148}
     radius: 22.6272
-    start: 318719
-    count: 40357
+    start: 412450
+    count: 45054
   - coord: {x: -2, y: 2}
     center: {x: 52, y: 25, z: 180}
     radius: 22.6272
-    start: 359076
-    count: 33870
+    start: 457504
+    count: 44888
   - coord: {x: -2, y: 3}
     center: {x: 52, y: 25, z: 212}
     radius: 22.6272
-    start: 392946
-    count: 2440
+    start: 502392
+    count: 3363
   - coord: {x: -1, y: -4}
     center: {x: 84, y: 25, z: -12}
     radius: 22.6272
-    start: 395386
-    count: 2080
+    start: 505755
+    count: 2427
   - coord: {x: -1, y: -3}
     center: {x: 84, y: 25, z: 20}
     radius: 22.6272
-    start: 397466
-    count: 40621
+    start: 508182
+    count: 48776
   - coord: {x: -1, y: -2}
     center: {x: 84, y: 25, z: 52}
     radius: 22.6272
-    start: 438087
-    count: 47160
+    start: 556958
+    count: 48521
   - coord: {x: -1, y: -1}
     center: {x: 84, y: 25, z: 84}
     radius: 22.6272
-    start: 485247
-    count: 70754
+    start: 605479
+    count: 68945
   - coord: {x: -1, y: 0}
     center: {x: 84, y: 25, z: 116}
     radius: 22.6272
-    start: 556001
-    count: 59143
+    start: 674424
+    count: 57161
   - coord: {x: -1, y: 1}
     center: {x: 84, y: 25, z: 148}
     radius: 22.6272
-    start: 615144
-    count: 52877
+    start: 731585
+    count: 55225
   - coord: {x: -1, y: 2}
     center: {x: 84, y: 25, z: 180}
     radius: 22.6272
-    start: 668021
-    count: 43586
+    start: 786810
+    count: 53776
   - coord: {x: -1, y: 3}
     center: {x: 84, y: 25, z: 212}
     radius: 22.6272
-    start: 711607
-    count: 3258
+    start: 840586
+    count: 3806
   - coord: {x: 0, y: -4}
     center: {x: 116, y: 25, z: -12}
     radius: 22.6272
-    start: 714865
-    count: 3031
+    start: 844392
+    count: 3544
   - coord: {x: 0, y: -3}
     center: {x: 116, y: 25, z: 20}
     radius: 22.6272
-    start: 717896
-    count: 45264
+    start: 847936
+    count: 54422
   - coord: {x: 0, y: -2}
     center: {x: 116, y: 25, z: 52}
     radius: 22.6272
-    start: 763160
-    count: 60248
+    start: 902358
+    count: 63045
   - coord: {x: 0, y: -1}
     center: {x: 116, y: 25, z: 84}
     radius: 22.6272
-    start: 823408
-    count: 70532
+    start: 965403
+    count: 69616
   - coord: {x: 0, y: 0}
     center: {x: 116, y: 25, z: 116}
     radius: 22.6272
-    start: 893940
-    count: 61827
+    start: 1035019
+    count: 60339
   - coord: {x: 0, y: 1}
     center: {x: 116, y: 25, z: 148}
     radius: 22.6272
-    start: 955767
-    count: 56950
+    start: 1095358
+    count: 56582
   - coord: {x: 0, y: 2}
     center: {x: 116, y: 25, z: 180}
     radius: 22.6272
-    start: 1012717
-    count: 38407
+    start: 1151940
+    count: 47722
   - coord: {x: 0, y: 3}
     center: {x: 116, y: 25, z: 212}
     radius: 22.6272
-    start: 1051124
-    count: 3335
+    start: 1199662
+    count: 3753
   - coord: {x: 1, y: -4}
     center: {x: 148, y: 25, z: -12}
     radius: 22.6272
-    start: 1054459
-    count: 2521
+    start: 1203415
+    count: 3402
   - coord: {x: 1, y: -3}
     center: {x: 148, y: 25, z: 20}
     radius: 22.6272
-    start: 1056980
-    count: 39259
+    start: 1206817
+    count: 51921
   - coord: {x: 1, y: -2}
     center: {x: 148, y: 25, z: 52}
     radius: 22.6272
-    start: 1096239
-    count: 55928
+    start: 1258738
+    count: 62175
   - coord: {x: 1, y: -1}
     center: {x: 148, y: 25, z: 84}
     radius: 22.6272
-    start: 1152167
-    count: 52606
+    start: 1320913
+    count: 54331
   - coord: {x: 1, y: 0}
     center: {x: 148, y: 25, z: 116}
     radius: 22.6272
-    start: 1204773
-    count: 42477
+    start: 1375244
+    count: 44601
   - coord: {x: 1, y: 1}
     center: {x: 148, y: 25, z: 148}
     radius: 22.6272
-    start: 1247250
-    count: 29647
+    start: 1419845
+    count: 32285
   - coord: {x: 1, y: 2}
     center: {x: 148, y: 25, z: 180}
     radius: 22.6272
-    start: 1276897
-    count: 38731
+    start: 1452130
+    count: 51492
   - coord: {x: 1, y: 3}
     center: {x: 148, y: 25, z: 212}
     radius: 22.6272
-    start: 1315628
-    count: 2500
+    start: 1503622
+    count: 3348
   - coord: {x: 2, y: -4}
     center: {x: 180, y: 25, z: -12}
     radius: 22.6272
-    start: 1318128
-    count: 311
+    start: 1506970
+    count: 2394
   - coord: {x: 2, y: -3}
     center: {x: 180, y: 25, z: 20}
     radius: 22.6272
-    start: 1318439
-    count: 13624
+    start: 1509364
+    count: 24381
   - coord: {x: 2, y: -2}
     center: {x: 180, y: 25, z: 52}
     radius: 22.6272
-    start: 1332063
-    count: 21027
+    start: 1533745
+    count: 27237
   - coord: {x: 2, y: -1}
     center: {x: 180, y: 25, z: 84}
     radius: 22.6272
-    start: 1353090
-    count: 13429
+    start: 1560982
+    count: 16179
   - coord: {x: 2, y: 0}
     center: {x: 180, y: 25, z: 116}
     radius: 22.6272
-    start: 1366519
-    count: 22511
+    start: 1577161
+    count: 26025
   - coord: {x: 2, y: 1}
     center: {x: 180, y: 25, z: 148}
     radius: 22.6272
-    start: 1389030
-    count: 20216
+    start: 1603186
+    count: 25437
   - coord: {x: 2, y: 2}
     center: {x: 180, y: 25, z: 180}
     radius: 22.6272
-    start: 1409246
-    count: 16612
+    start: 1628623
+    count: 35672
   - coord: {x: 2, y: 3}
     center: {x: 180, y: 25, z: 212}
     radius: 22.6272
-    start: 1425858
-    count: 351
+    start: 1664295
+    count: 2462
+  - coord: {x: 3, y: -4}
+    center: {x: 212, y: 25, z: -12}
+    radius: 22.6272
+    start: 1666757
+    count: 122
   - coord: {x: 3, y: -3}
     center: {x: 212, y: 25, z: 20}
     radius: 22.6272
-    start: 1426209
-    count: 48
+    start: 1666879
+    count: 363
   - coord: {x: 3, y: -2}
     center: {x: 212, y: 25, z: 52}
     radius: 22.6272
-    start: 1426257
-    count: 1784
+    start: 1667242
+    count: 2214
   - coord: {x: 3, y: -1}
     center: {x: 212, y: 25, z: 84}
     radius: 22.6272
-    start: 1428041
-    count: 2089
+    start: 1669456
+    count: 2228
   - coord: {x: 3, y: 0}
     center: {x: 212, y: 25, z: 116}
     radius: 22.6272
-    start: 1430130
-    count: 2801
+    start: 1671684
+    count: 3151
   - coord: {x: 3, y: 1}
     center: {x: 212, y: 25, z: 148}
     radius: 22.6272
-    start: 1432931
-    count: 1091
+    start: 1674835
+    count: 1541
   - coord: {x: 3, y: 2}
     center: {x: 212, y: 25, z: 180}
     radius: 22.6272
-    start: 1434022
-    count: 327
+    start: 1676376
+    count: 2540
+  - coord: {x: 3, y: 3}
+    center: {x: 212, y: 25, z: 212}
+    radius: 22.6272
+    start: 1678916
+    count: 136

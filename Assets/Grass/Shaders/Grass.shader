@@ -33,14 +33,14 @@ Shader "Grass/GrassField"
         _ColorBrightness    ("颜色亮度 ColorBrightness", Float) = 1.0
         _ColorRemap         ("根尖过渡指数 ColorRemap", Range(0.2, 8)) = 1.0
         _BladeTintStrength  ("单株明暗差", Range(0, 1)) = 0.28
-        _FadeAlbedo         ("草尖褪色色 FadeAlbedo", Color) = (1.00, 0.92, 0.35, 0)
+        _FadeAlbedo         ("草尖褪色 FadeAlbedo", Color) = (1.00, 0.92, 0.35, 0)
         _NoFadeColorSoft    ("褪色柔和度 NoFadeColorSoft", Range(0.01, 1)) = 0.22
-        _TipFadeAmount      ("褪色强度（逐株随机参与）", Range(0, 1)) = 0.75
+        _TipFadeAmount      ("随机褪色强度", Range(0, 1)) = 0.75
 
         // ── 形状 ────────────────────────────────────────────────────────────
         [Header(Shape)]
-        _Width              ("草叶宽度（米） Width", Float) = 0.035
-        _Height             ("草叶高度（米） Height", Float) = 0.85
+        _Width              ("草叶宽度 Width", Float) = 0.035
+        _Height             ("草叶高度 Height", Float) = 0.85
         _P1XMidpoint        ("弯曲中点 P1Xmidpoint", Range(-1, 1)) = 0.0
         _P1YCurve           ("弯曲高度 P1YCurve", Range(0, 1)) = 0.5
         _BendAmount         ("整体前倾量", Range(-2, 2)) = 0.25
@@ -48,7 +48,7 @@ Shader "Grass/GrassField"
         // ── 法线 ────────────────────────────────────────────────────────────
         [Header(Normal)]
         _NormalYMidribSoft  ("中脉柔和度 NormalYMidribSoft", Range(0.01, 1)) = 0.1
-        _NormalYRimPosition ("内折起点 NormalYRimPosition", Range(0, 1)) = 0.5
+        _NormalYRimPosition ("法线内折起点 NormalYRimPosition", Range(0, 1)) = 0.5
         _NormalYRimSoft     ("内折柔和度 NormalYRimSoft", Range(0.01, 1)) = 0.08
         _NormalYStrength    ("内折强度 NormalYStrength", Range(0, 4)) = 0.7
 
@@ -60,50 +60,50 @@ Shader "Grass/GrassField"
         _SpecularMax        ("高光上限 SpecularMax", Range(0, 1)) = 0.1
         _RoughSpecularTill  ("噪声平铺 RoughSpecularTill", Vector) = (1, 2, 0, 1)
         _AOPower            ("AO 指数 AOPower", Range(0.1, 8)) = 2.2
-        _Translucency       ("透光包裹强度", Range(0, 1)) = 0.35
-        _TranslucencyBoost  ("逆光透亮强度", Range(0, 2)) = 0.9
+        _Translucency       ("透光度 Translucency", Range(0, 1)) = 0.35
+        _TranslucencyBoost  ("逆光透光度 TranslucencyBoost", Range(0, 2)) = 0.9
 
         // ── 厚度 ────────────────────────────────────────────────────────────
         [Header(Thickness)]
-        _ThicknessTilt      ("侧视倾斜量（0=关）", Range(0, 1)) = 0.65
+        _ThicknessTilt      ("侧视厚度修正量 ThicknessTilt", Range(0, 1)) = 0.65
 
         // ── 玩家交互 ────────────────────────────────────────────────────────
         [Header(Grass Interaction)]
-        _TrailStrength      ("交互强度", Range(0, 4)) = 2.2
-        _TrailMidWeight     ("交互弯曲权重（中点）", Range(0, 1)) = 0.5
-        _TrailFlatten       ("交互压矮", Range(0, 1)) = 0.45
-        [Toggle] _TrailDebug ("调试：显示推力", Float) = 0
+        _TrailStrength      ("交互强度 TrailStrength", Range(0, 4)) = 2.2
+        _TrailMidWeight     ("中点交互弯曲权重 TrailMidWeight", Range(0, 1)) = 0.5
+        _TrailFlatten       ("交互压矮 TrailFlatten", Range(0, 1)) = 0.45
+        [Toggle] _TrailDebug ("Debug", Float) = 0
 
         // ── 风 ──────────────────────────────────────────────────────────────
         [Header(Wind)]
-        [NoScaleOffset] _WindNoise ("风噪声（R 通道）", 2D) = "gray" {}
-        _WindTexScale       ("风纹理尺度（米/次平铺，UE 中为 cm）", Float) = 50.0
-        _WindRandom         ("逐株 UV 随机 WindRandom", Float) = 1.0
+        [NoScaleOffset] _WindNoise ("风场噪声 WindNoise", 2D) = "gray" {}
+        _WindTexScale       ("纹理缩放 WindTexScale ", Float) = 50.0
+        _WindRandom         ("逐株随机 WindRandom", Float) = 1.0
         _WindSpeed          ("风向/速度 WindSpeed(XYZ)", Vector) = (1.0, 0.2, 0.7, 0)
-        _WindSwell          ("风浪摆幅 WindSwell（UE 单位 cm）", Float) = 60.0
-        _FlutterLength      ("飘动长度 FlutterLength（UE 单位 cm）", Float) = 50.0
+        _WindSwell          ("风浪摆幅 WindSwell", Float) = 60.0
+        _FlutterLength      ("飘动长度 FlutterLength", Float) = 50.0
         _FlutterSpeed       ("飘动速度 FlutterSpeed", Float) = 2.0
         _WindFlutter        ("飘动强度 WindFlutter", Float) = 3.0
-        _WindTotalScale     ("风总强度 WindTotalScale", Float) = 1.0
+        _WindTotalScale     ("总强度 WindTotalScale", Float) = 1.0
         _WindScaleMidpoint  ("中点风权重 WindScale(MidPoint)", Range(0, 2)) = 0.5
         _WindScaleTop       ("尖端风权重 WindScale(Top)", Range(0, 2)) = 1.0
-        [Toggle] _WindDebug ("可视化风浪 WindVisualDebug", Float) = 0
+        [Toggle] _WindDebug ("Debug可视化 WindVisualDebug", Float) = 0
 
         // ── 距离 ────────────────────────────────────────────────────────────
         [Header(Distance)]
-        _SpecularDistanceStart ("高光衰减起点（米）", Float) = 15
-        _SpecularDistanceEnd   ("高光衰减终点（米）", Float) = 45
-        _FadeStart             ("融合起点（米）", Float) = 28
-        _FadeEnd               ("融合终点（米）", Float) = 40
-        _FarBlendStrength      ("远处融合强度", Range(0, 1)) = 0.45
-        _AmbientBoost          ("环境光倍率", Range(0, 4)) = 1.0
+        _SpecularDistanceStart ("高光衰减起点 SpecularDistanceStart", Float) = 15
+        _SpecularDistanceEnd   ("高光衰减终点 SpecularDistanceEnd", Float) = 45
+        _FadeStart             ("融合起点 FadeStart  ", Float) = 28
+        _FadeEnd               ("融合终点 FadeEnd", Float) = 40
+        _FarBlendStrength      ("远处融合强度 FarBlendStrength", Range(0, 1)) = 0.45
+        _AmbientBoost          ("环境光倍率 AmbientBoost", Range(0, 4)) = 1.0
 
         [Header(Anti Flicker)]
-        _MinPixelWidth      ("远处最小宽度（像素）", Range(0.5, 6)) = 1.6
-        _FlutterFadeStart   ("停用抖动起点（米）", Float) = 10
-        _FlutterFadeEnd     ("停用抖动终点（米）", Float) = 30
-        _NormalFadeStart    ("法线滤波起点（米）", Float) = 8
-        _NormalFadeEnd      ("法线滤波终点（米）", Float) = 26
+        _MinPixelWidth      ("远处最小宽度 MinPixelWidth", Range(0.5, 6)) = 1.6
+        _FlutterFadeStart   ("停用抖动起点 FlutterFadeStart", Float) = 10
+        _FlutterFadeEnd     ("停用抖动终点 FlutterFadeEnd", Float) = 30
+        _NormalFadeStart    ("法线滤波起点 NormalFadeStart", Float) = 8
+        _NormalFadeEnd      ("法线滤波终点 NormalFadeEnd", Float) = 26
     }
 
     SubShader

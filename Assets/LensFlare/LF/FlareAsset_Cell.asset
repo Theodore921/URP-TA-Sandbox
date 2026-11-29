@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a6c81cba8387aa04e8a7fb4145ca1650, type: 3}
   m_Name: FlareAsset_Cell
   m_EditorClassIdentifier: 
-  flareSprite: {fileID: 2800000, guid: c24abdf63aa3ef74ea7c6295d6773f50, type: 3}
+  flareSprite: {fileID: 2800000, guid: 95232d0ab70d49a4382c0471fd1f864b, type: 3}
   fadeWithScale: 1
   fadeWithAlpha: 1
   spriteBlocks:
@@ -25,7 +25,31 @@ MonoBehaviour:
       y: 0
       width: 0.5
       height: 0.5
-    scale: 0.12
+    scale: 0.06
+    offset: 0.69
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - useLightColor: 1
+    useRotation: 0
+    index: 3
+    block:
+      serializedVersion: 2
+      x: 0.5
+      y: 0
+      width: 0.5
+      height: 0.5
+    scale: 0.02
+    offset: 0.81
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - useLightColor: 0
+    useRotation: 0
+    index: 3
+    block:
+      serializedVersion: 2
+      x: 0.5
+      y: 0
+      width: 0.5
+      height: 0.5
+    scale: 0.04
     offset: 0.64
     color: {r: 1, g: 1, b: 1, a: 1}
   - useLightColor: 0
@@ -37,9 +61,9 @@ MonoBehaviour:
       y: 0
       width: 0.5
       height: 0.5
-    scale: 0.22
-    offset: 0.39
-    color: {r: 1, g: 1, b: 1, a: 1}
+    scale: 0.04
+    offset: 0.1
+    color: {r: 0.7830189, g: 0.7830189, b: 0.7830189, a: 1}
   - useLightColor: 0
     useRotation: 0
     index: 3
@@ -49,19 +73,43 @@ MonoBehaviour:
       y: 0
       width: 0.5
       height: 0.5
-    scale: 0.32
-    offset: 0.31
-    color: {r: 1, g: 1, b: 1, a: 1}
+    scale: 0.03
+    offset: 0.04
+    color: {r: 0.6792453, g: 0.6792453, b: 0.6792453, a: 1}
   - useLightColor: 0
-    useRotation: 1
-    index: 2
+    useRotation: 0
+    index: 3
     block:
       serializedVersion: 2
-      x: 0
+      x: 0.5
       y: 0
       width: 0.5
       height: 0.5
-    scale: 0.06
-    offset: 0.81
+    scale: 0.01
+    offset: 0.3
     color: {r: 1, g: 1, b: 1, a: 1}
+  - useLightColor: 1
+    useRotation: 1
+    index: 3
+    block:
+      serializedVersion: 2
+      x: 0.5
+      y: 0
+      width: 0.5
+      height: 0.5
+    scale: 0.01
+    offset: -0.13
+    color: {r: 0.735849, g: 0.6976682, b: 0.6976682, a: 1}
+  - useLightColor: 0
+    useRotation: 1
+    index: 1
+    block:
+      serializedVersion: 2
+      x: 0.5
+      y: 0.5
+      width: 0.5
+      height: 0.5
+    scale: 0.02
+    offset: -0.48
+    color: {r: 0.5754717, g: 0.5754717, b: 0.5754717, a: 1}
   modelCell: {x: 2, y: 2}

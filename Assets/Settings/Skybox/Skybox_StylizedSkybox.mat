@@ -74,7 +74,7 @@ Material:
     - _HorizonContribution: 0.5
     - _HorizonLineExponent: 64
     - _HorizonPower: 1
-    - _MoonIntensity: -0
+    - _MoonIntensity: 0
     - _MoonRadius: 4.9
     - _MoonScreenSpace: 0
     - _NightSign: -1
@@ -88,11 +88,11 @@ Material:
     - _StarsSize: 3.72
     - _StarsSpeed: 0
     - _SunDiskHQ: 1
-    - _SunHaloExponent: 258
-    - _SunHaloIntensity: 0.04
+    - _SunHaloExponent: 512
+    - _SunHaloIntensity: 0.13
     - _SunRadius: 0.1
-    - _SunSize: 0.015
-    - _SunSizeConvergence: 1.86
+    - _SunSize: 0.036
+    - _SunSizeConvergence: 7.74
     m_Colors:
     - _Cloud2Color: {r: 0.7735849, g: 0.7071616, b: 0.5801887, a: 1}
     - _CloudColor: {r: 1, g: 1, b: 1, a: 1}

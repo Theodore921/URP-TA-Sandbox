@@ -36,14 +36,14 @@ public class StylizedSkyboxMoonDriver : MonoBehaviour
     [Tooltip("代表月亮朝向的 Transform，其 forward(+Z) 指向月亮在天球上的位置。留空则用挂本脚本的物体自身。")]
     public Transform moon;
 
-    [Header("月亮位置（以下两项是唯一控制入口）")]
+    [Header("月亮位置")]
     [Tooltip("月亮在天球上的世界方向，会自动归一化。勾选 Drive Rotation 时由脚本写入 Transform。")]
     public Vector3 moonDirection = Vector3.forward;
 
     [Tooltip("勾选：由脚本用 moonDirection 驱动 Transform 朝向（推荐，位置只由这里决定）。\n不勾选：直接读取 Transform 自己的 forward，适合在 Scene 视图里手动摆月亮。")]
     public bool driveRotation = false;
 
-    [Header("目标材质（可选）")]
+    [Header("目标材质")]
     [Tooltip("天空盒材质。只有在你希望脚本同时接管 _MoonIntensity 时才需要填。")]
     public Material skyboxMaterial;
 

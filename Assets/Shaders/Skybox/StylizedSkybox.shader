@@ -44,95 +44,95 @@ Shader "Skybox/StylizedSkybox"
         _SkyGradientExponent("渐变指数 SkyGradientExponent", Range(0.05, 10)) = 1.5
 
         // ── ② 地面 ──────────────────────────────────────────────────────────
-        _GroundColor    ("地面颜色", Color) = (0.22, 0.21, 0.19, 1)
-        _GroundSharpness("地面过渡锐度", Range(0.001, 0.5)) = 0.05
+        _GroundColor    ("地面颜色 _GroundColor", Color) = (0.22, 0.21, 0.19, 1)
+        _GroundSharpness("地面过渡锐度 _GroundSharpness", Range(0.001, 0.5)) = 0.05
 
         // ── ③ 星空 ──────────────────────────────────────────────────────────
         [Header(Stars)]
-        _StarsTex     ("星点贴图", 2D) = "black" {}
-        _StarMaskTex  ("星空遮罩贴图", 2D) = "white" {}
-        _StarsColor   ("星星颜色", Color) = (0.85, 0.88, 1.0, 1)
+        _StarsTex     ("星点贴图 _StarsTex", 2D) = "black" {}
+        _StarMaskTex  ("星空遮罩贴图 _StarMaskTex", 2D) = "white" {}
+        _StarsColor   ("星星颜色 _StarsColor", Color) = (0.85, 0.88, 1.0, 1)
         _StarsSize    ("星点密度 _StarsSize", Float) = 20
         _StarMaskSize ("遮罩密度 _StarMaskSize", Float) = 5
         _StarsSpeed   ("流动速度 _StarsSpeed", Float) = 0.01
         _StarsIntensity("星星强度", Range(0, 2)) = 1
-        _StarHorizonFade("地平线消光强度 (0=不淡出)", Range(0, 2)) = 0.35
-        _StarTwinkle  ("闪烁强度 (0=不闪)", Range(0, 1)) = 0.35
-        _StarTwinkleSpeed("闪烁速度 (弧度/秒)", Range(0, 30)) = 4
-        _NightSign    ("昼夜符号 _NightSign (-1 白天不显星)", Float) = -1
+        _StarHorizonFade("地平线消光强度 _StarHorizonFade", Range(0, 2)) = 0.35
+        _StarTwinkle  ("闪烁强度 _StarTwinkle", Range(0, 1)) = 0.35
+        _StarTwinkleSpeed("闪烁速度 _StarTwinkleSpeed", Range(0, 30)) = 4
+        _NightSign    ("昼夜符号 _NightSign", Float) = -1
 
         // ── ④ 月亮 ──────────────────────────────────────────────────────────
         [Header(Moon)]
-        _MoonTex      ("月亮贴图(带Alpha)", 2D) = "black" {}
-        _MoonColor    ("月亮颜色", Color) = (0.90, 0.93, 1.0, 1)
-        _MoonRadius   ("月亮大小 _MoonRadius (越大月亮越小)", Range(1, 60)) = 20
-        _MoonIntensity("月亮强度 (需C#驱动, 未接驱动请保持0)", Range(0, 1)) = 0
-        [Toggle(MOON_SCREENSPACE)] _MoonScreenSpace ("用屏幕空间方案(#4, 会有畸变)", Float) = 0
+        _MoonTex      ("月亮贴图 _MoonTex", 2D) = "black" {}
+        _MoonColor    ("月亮颜色 _MoonColor", Color) = (0.90, 0.93, 1.0, 1)
+        _MoonRadius   ("月亮大小 _MoonRadius", Range(1, 60)) = 20
+        _MoonIntensity("月亮强度(Controlled by script) _MoonIntensity", Range(0, 1)) = 0
+        [Toggle(MOON_SCREENSPACE)] _MoonScreenSpace ("屏幕空间方案", Float) = 0
 
         // ── ⑤ 太阳 ──────────────────────────────────────────────────────────
         [Header(Sun)]
-        _SunColor       ("日盘颜色 sunColor", Color) = (1.0, 0.97, 0.88, 1)
-        _SunHaloColor   ("光晕颜色 litColor", Color) = (1.0, 0.72, 0.42, 1)
-        _SunHaloExponent("光晕指数 sunHaloExponent", Range(1, 512)) = 64
-        _SunHaloIntensity("光晕强度", Range(0, 4)) = 1
-        _SunRadius      ("日盘角半径 (SIMPLE 模式)", Range(0.0001, 0.1)) = 0.02
-        [Toggle(SUN_HQ)] _SunDiskHQ ("高质量日盘 (HQ / Cornette-Shanks)", Float) = 0
-        _SunSize        ("HQ 日盘大小 _SunSize (越大越锐利)", Range(0.001, 1)) = 0.15
+        _SunColor       ("日盘颜色 _SunColor", Color) = (1.0, 0.97, 0.88, 1)
+        _SunHaloColor   ("光晕颜色 _SunHaloColor", Color) = (1.0, 0.72, 0.42, 1)
+        _SunHaloExponent("光晕指数 _SunHaloExponent", Range(1, 512)) = 64
+        _SunHaloIntensity("光晕强度 _SunHaloIntensity", Range(0, 4)) = 1
+        _SunRadius      ("日盘角半径 _SunRadius", Range(0.0001, 0.1)) = 0.02
+        [Toggle(SUN_HQ)] _SunDiskHQ ("Mie散射日盘", Float) = 0
+        _SunSize        ("HQ 日盘大小 _SunSize", Range(0.001, 1)) = 0.15
         _SunSizeConvergence("HQ 收敛 _SunSizeConvergence", Range(1, 10)) = 3
 
         // ── ⑥ 云层 ──────────────────────────────────────────────────────────
         [Header(Clouds)]
-        _CloudTex          ("云层贴图 (R 通道)", 2D) = "black" {}
-        _CloudColor        ("云层颜色", Color) = (1, 1, 1, 1)
-        _CloudOpacity      ("云层不透明度", Range(0, 1)) = 1
-        _CloudRotationSpeed("云层旋转速度 (度每秒)", Float) = 2
-        _CloudCoverage     ("云覆盖率阈值 (越大云越少)", Range(0, 1)) = 0.38
-        _CloudSoftness     ("云边缘柔和度", Range(0.01, 0.6)) = 0.25
-        _CloudWarp         ("平铺域扭曲强度", Range(0, 0.15)) = 0.04
-        _CloudMacro        ("宏观云量变化", Range(0, 0.4)) = 0.15
-        _CloudMacroScale   ("宏观变化尺度", Range(0.02, 0.5)) = 0.12
+        _CloudTex          ("云层贴图(R) _CloudTex", 2D) = "black" {}
+        _CloudColor        ("云层颜色 _CloudColor", Color) = (1, 1, 1, 1)
+        _CloudOpacity      ("云层不透明度 _CloudOpacity", Range(0, 1)) = 1
+        _CloudRotationSpeed("云层旋转速度 _CloudRotationSpeed", Float) = 2
+        _CloudCoverage     ("云覆盖率阈值 _CloudCoverage", Range(0, 1)) = 0.38
+        _CloudSoftness     ("云边缘柔和度 _CloudSoftness", Range(0.01, 0.6)) = 0.25
+        _CloudWarp         ("平铺域扭曲强度 _CloudWarp", Range(0, 0.15)) = 0.04
+        _CloudMacro        ("宏观云量变化 _CloudMacro", Range(0, 0.4)) = 0.15
+        _CloudMacroScale   ("宏观变化尺度 _CloudMacroScale", Range(0.02, 0.5)) = 0.12
         [Toggle(CLOUD_PLANAR)] _CloudPlanar ("启用平面投影云层", Float) = 0
-        _CloudPlaneHeight  ("云层高度 (米)", Float) = 700
-        _CloudScale        ("云层纹理缩放 (每米)", Float) = 0.005
+        _CloudPlaneHeight  ("云层高度", Float) = 700
+        _CloudScale        ("云层纹理缩放", Float) = 0.005
         _CloudHorizonFade  ("地平线淡出范围", Range(0.01, 0.6)) = 0.12
 
         [Header(Clouds Lighting)]
-        _CloudLitColor     ("云受光色", Color) = (1, 1, 1, 1)
-        _CloudShadowColor  ("云阴影色", Color) = (0.35, 0.42, 0.52, 1)
-        _CloudSunIntensity ("受光强度", Range(0, 4)) = 1
-        _CloudBumpScale    ("密度起伏强度", Range(0, 3)) = 1
-        _CloudBumpOffset   ("梯度采样偏移 (UV)", Range(0.0005, 0.02)) = 0.004
-        _CloudShadowAbsorb ("云自阴影吸收", Range(0.1, 8)) = 2
-        _CloudShadowFloor  ("云阴影环境光底", Range(0, 1)) = 0.15
-        _CloudShadowStep   ("自阴影取样步长 (米)", Range(10, 2000)) = 200
-        _CloudShadowSlant  ("自阴影斜射修正 (0=关闭)", Range(0, 1)) = 1
-        _CloudPhaseG       ("散射相位 g (越大前向越强)", Range(0, 0.95)) = 0.7
-        _CloudPhaseIntensity("散射相位强度", Range(0, 4)) = 1
+        _CloudLitColor     ("云受光色 _CloudLitColor", Color) = (1, 1, 1, 1)
+        _CloudShadowColor  ("云阴影色 _CloudShadowColor", Color) = (0.35, 0.42, 0.52, 1)
+        _CloudSunIntensity ("受光强度 _CloudSunIntensity", Range(0, 4)) = 1
+        _CloudBumpScale    ("密度起伏强度 _CloudBumpScale", Range(0, 3)) = 1
+        _CloudBumpOffset   ("梯度采样偏移(UV) _CloudBumpOffset", Range(0.0005, 0.02)) = 0.004
+        _CloudShadowAbsorb ("云自阴影吸收 _CloudShadowAbsorb", Range(0.1, 8)) = 2
+        _CloudShadowFloor  ("云阴影环境光底 _CloudShadowFloor", Range(0, 1)) = 0.15
+        _CloudShadowStep   ("自阴影取样步长 _CloudShadowStep", Range(10, 2000)) = 200
+        _CloudShadowSlant  ("自阴影斜射修正 _CloudShadowSlant", Range(0, 1)) = 1
+        _CloudPhaseG       ("散射相位g(越大前向散射越强) _CloudPhaseG", Range(0, 0.95)) = 0.7
+        _CloudPhaseIntensity("散射相位强度 _CloudPhaseIntensity", Range(0, 4)) = 1
 
         [Header(Clouds Layer 2 High)]
-        _Cloud2Enable       ("启用高层云", Range(0, 1)) = 1
-        _Cloud2Height       ("高层云高度 (米)", Float) = 2200
-        _Cloud2Scale        ("高层云纹理缩放 (每米)", Float) = 0.0003
-        _Cloud2Coverage     ("高层云覆盖率", Range(0, 1)) = 0.45
-        _Cloud2Softness     ("高层云柔和度", Range(0.01, 0.6)) = 0.35
-        _Cloud2Opacity      ("高层云不透明度", Range(0, 1)) = 0.55
-        _Cloud2RotationSpeed("高层云旋转速度 (度每秒)", Float) = 0.6
-        _Cloud2Color        ("高层云颜色", Color) = (1, 1, 1, 1)
+        _Cloud2Enable       ("启用高层云 _Cloud2Enable", Range(0, 1)) = 1
+        _Cloud2Height       ("高层云高度(米) _Cloud2Height", Float) = 2200
+        _Cloud2Scale        ("高层云纹理缩放 _Cloud2Scale", Float) = 0.0003
+        _Cloud2Coverage     ("高层云覆盖率 _Cloud2Coverage", Range(0, 1)) = 0.45
+        _Cloud2Softness     ("高层云柔和度 _Cloud2Softness", Range(0.01, 0.6)) = 0.35
+        _Cloud2Opacity      ("高层云不透明度 _Cloud2Opacity", Range(0, 1)) = 0.55
+        _Cloud2RotationSpeed("高层云旋转速度 _Cloud2RotationSpeed", Float) = 0.6
+        _Cloud2Color        ("高层云颜色 _Cloud2Color", Color) = (1, 1, 1, 1)
 
         [Header(Clouds Legacy Dome)]
         _CloudHeightFade   ("旧方案地平线高度遮罩", Range(0.01, 1)) = 0.25
 
         // ── ⑦ 天际线 ────────────────────────────────────────────────────────
         [Header(Horizon)]
-        _HorizonColor       ("天际线颜色 skyEdgeCol", Color) = (1.0, 0.78, 0.55, 1)
-        _HorizonLineExponent("horizonLineExponent", Range(1, 512)) = 64
-        _HorizonPower       ("horizonPower (原文保留参数, 暂未使用)", Range(0, 4)) = 1
-        _HorizonContribution("contribution", Range(0, 1)) = 0.5
+        _HorizonColor       ("_HorizonColor", Color) = (1.0, 0.78, 0.55, 1)
+        _HorizonLineExponent("_HorizonLineExponent", Range(1, 512)) = 64
+        _HorizonPower       ("_HorizonPower(deprecated)", Range(0, 4)) = 1
+        _HorizonContribution("_HorizonContribution", Range(0, 1)) = 0.5
 
         // ── 输出 ────────────────────────────────────────────────────────────
         [Header(Output)]
-        _Tint    ("整体染色", Color) = (1, 1, 1, 1)
-        _Exposure("曝光", Range(0, 8)) = 1
+        _Tint    ("整体Tint", Color) = (1, 1, 1, 1)
+        _Exposure("曝光 _Exposure", Range(0, 8)) = 1
     }
 
     SubShader
